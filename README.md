@@ -1,16 +1,149 @@
-# React + Vite
+# Student Management System – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Student Management System frontend developed using **React.js and Vite**. This application communicates with a Spring Boot REST API to perform student management operations.
 
-Currently, two official plugins are available:
+## 🚀 Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend Library |
+| JavaScript | Programming Language |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| Axios | HTTP Client |
+| Vite | Development Server and Build Tool |
+| VS Code | Development Environment |
+| Git & GitHub | Version Control |
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Add new student records.
+- View all students.
+- View individual student details.
+- Update existing student information.
+- Delete student records.
+- Communicate with Spring Boot REST APIs.
+- Dynamic user interface.
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+student-frontend/
+│
+├── public/
+├── src/
+│   ├── assets/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+│
+├── .gitignore
+├── index.html
+├── package.json
+├── package-lock.json
+├── vite.config.js
+└── README.md
+```
+
+*Note: The actual project structure may vary.*
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Node.js
+- npm
+- VS Code
+- Git
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/nagarajugadioyina/StudentManagement-Frontend.git
+```
+
+### Step 2: Open the Project
+
+```bash
+cd StudentManagement-Frontend
+```
+
+### Step 3: Install Dependencies
+
+```bash
+npm install
+```
+
+### Step 4: Start the Development Server
+
+```bash
+npm run dev
+```
+
+The frontend application will be available at:
+
+http://localhost:5173
+
+## 🔗 Backend Integration
+
+The React frontend communicates with the Spring Boot backend using Axios.
+
+Backend Base URL:
+
+```text
+http://localhost:8080/students
+```
+
+The frontend sends HTTP requests to the backend for:
+
+- Creating student records.
+- Retrieving student records.
+- Updating student records.
+- Deleting student records.
+
+## 🏗️ Application Architecture
+
+```text
+React Frontend
+      |
+      | Axios / HTTP Requests
+      |
+      v
+Spring Boot REST API
+      |
+      v
+Oracle Database
+```
+
+## 🧪 Testing
+
+The application can be tested by running both frontend and backend locally.
+
+1. Start Oracle Database.
+2. Run the Spring Boot backend.
+3. Start the React frontend.
+4. Test student CRUD operations through the user interface.
+
+## 🎯 Learning Outcomes
+
+Through this project, I gained practical experience in:
+
+- React components and JSX.
+- Managing component state.
+- Handling user input and events.
+- Making API requests using Axios.
+- Integrating React with Spring Boot.
+- Performing CRUD operations.
+- Managing frontend dependencies using npm.
+- Using Git and GitHub.
+
+## 👨‍💻 Developer
+
+**Nagaraju Gadiboyina**
+
+GitHub: https://github.com/nagarajugadiboyina
+
+---
+
+⭐ If you find this project useful, feel free to explore the repository.
