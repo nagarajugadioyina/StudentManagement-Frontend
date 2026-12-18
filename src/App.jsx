@@ -2,7 +2,7 @@ import React, { useState, useEffect } from "react";
 import axios from "axios";
 import "./App.css";
 
-const API_URL = "http://localhost:8080/students";
+const API_URL = "https://studentmanagement-backend-rgi4.onrender.com/students";
 
 function App() {
 
